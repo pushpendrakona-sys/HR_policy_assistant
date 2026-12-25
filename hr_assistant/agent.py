@@ -1,0 +1,12 @@
+"""step 7 : build the agent that ties the llm and the search tool together """
+
+from langchain.agents import create_agent
+
+from hr_assistant import config 
+
+
+def create_hr_agent(LLm,tools):
+    """return a langchain agent that can call our tools to answer questions"""
+    return create_agent(model = LLm ,
+                        tools=tools,
+                        system_prompt=config.SYSTEM_PROMPT)
