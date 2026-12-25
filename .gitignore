@@ -2,3 +2,4 @@ basicenv
 .env
 faiss_index
 __pycache__
+.venv
